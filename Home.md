@@ -5,3 +5,9 @@
 - ワイヤーフレーム：[figma](https://www.figma.com/file/qJ3tQ9RBhjvnz2xS39R3Hc/AnimeRecommend?node-id=0%3A1)
 - 進捗管理: [kanban](https://github.com/hoppiece/anime-tinder/projects/1)
 - API Reference:[swagger](https://editor.swagger.io/)にて`api-document.yaml`を開く。
+
+## ブランチ
+以下、
+- デザインはdesign/{ページ名}
+- 機能はfeature/{front or server}/{機能名}
+に統一する。
