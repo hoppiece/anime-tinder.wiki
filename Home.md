@@ -11,4 +11,5 @@
 - デザインはdesign/{ページ名}
 - 機能はfeature/{front or server}/{機能名}
 - 細かい修正はfix/{機能名}
+
 に統一する。
